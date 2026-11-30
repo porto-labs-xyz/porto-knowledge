@@ -5,7 +5,7 @@ type: document
 
 # Porto Brand Voice
 
-Kiln website The primary public website is https://letskiln.xyz. Verify production changes on this domain and use it for public site links. Homepage headline, 26 November 2026 Use “Keep the work close.” for the homepage opening and link preview. Set “Keep the” above the outline, “work” inside it and “close.” below it on the right. Previous direction, 14 November 2026 The founder approved Sites v48: Monument Grotesk,.
+Kiln website The primary public website is https://letskiln.xyz. Verify production changes on this domain and use it for public site links. Homepage direction, 29 November 2026 The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide.
 
 ## Connected knowledge
 
@@ -17,7 +17,11 @@ Kiln website The primary public website is https://letskiln.xyz. Verify producti
 
 The primary public website is https://letskiln.xyz. Verify production changes on this domain and use it for public site links.
 
-## Homepage headline, 26 November 2026
+## Homepage direction, 29 November 2026
+
+The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide on warm paper (#F1F0EC), with ink (#101112), yellow (#FDCD45), ABC Monument Grotesk and IBM Plex Mono. The sharing card uses the deck cover. Keep registration, booking and privacy accessible from the teaser.
+
+## Previous homepage headline, 26 November 2026
 
 Use “Keep the work close.” for the homepage opening and link preview. Set “Keep the” above the outline, “work” inside it and “close.” below it on the right.
 

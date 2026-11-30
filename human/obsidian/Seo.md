@@ -5,7 +5,7 @@ type: document
 
 # Seo
 
-import React from 'react' import { graphql, useStaticQuery } from 'gatsby' export default function Seo({ title, description, path, hero = false }) { const { site } = useStaticQuery(graphql query KilnSharingMetadata { site { siteMetadata { siteUrl sharingOrigin } } } ) const { siteUrl, sharingOrigin } = site.siteMetadata const url = ${siteUrl}${path} const image = ${sharingOrigin}/images/kiln-keep-the-work-close.png.
+import React from 'react' import { graphql, useStaticQuery } from 'gatsby' export default function Seo({ title, description, path, hero = false, themeColor = "f6f6f2", shareImage }) { const { site } = useStaticQuery(graphql query KilnSharingMetadata { site { siteMetadata { siteUrl sharingOrigin } } } ) const { siteUrl, sharingOrigin } = site.siteMetadata const url = ${siteUrl}${path} const image =.
 
 ## Connected knowledge
 
@@ -16,7 +16,7 @@ No outgoing links.
 import React from 'react'
 import { graphql, useStaticQuery } from 'gatsby'
 
-export default function Seo({ title, description, path, hero = false }) {
+export default function Seo({ title, description, path, hero = false, themeColor = "#f6f6f2", shareImage }) {
   const { site } = useStaticQuery(graphql`
     query KilnSharingMetadata {
       site {
@@ -26,19 +26,19 @@ export default function Seo({ title, description, path, hero = false }) {
   `)
   const { siteUrl, sharingOrigin } = site.siteMetadata
   const url = `${siteUrl}${path}`
-  const image = `${sharingOrigin}/images/kiln-keep-the-work-close.png`
-  const imageAlt = '“Keep the work close.” beside a charcoal Kiln One workstation with a leather handle.'
+  const image = `${sharingOrigin}${shareImage?.path ?? "/images/kiln-keep-the-work-close.png"}`
+  const imageAlt = shareImage?.alt ?? '“Keep the work close.” beside a charcoal Kiln One workstation with a leather handle.'
   return <>
     <html lang="en" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#f6f6f2" />
+    <meta name="theme-color" content={themeColor} />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512" />
     <link rel="preload" href="/assets/fonts/ABCMonumentGrotesk-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-    {hero && <link rel="preload" as="image" href="/assets/kiln/finishes/charcoal-device-6400.webp" />}
+    {hero && <link rel="preload" as="image" href="/assets/kiln/finishes/charcoal-hero-1600.webp" imageSrcSet="/assets/kiln/finishes/charcoal-hero-1600.webp 1600w, /assets/kiln/finishes/charcoal-hero-3200.webp 3200w" imageSizes="100vw" fetchPriority="high" />}
     <meta property="og:type" content="website" />
     <meta property="og:url" content={`${sharingOrigin}${path}`} />
     <meta property="og:title" content={title} />

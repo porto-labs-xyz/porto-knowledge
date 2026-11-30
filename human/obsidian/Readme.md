@@ -5,7 +5,7 @@ type: document
 
 # Readme
 
-Kiln by Porto Labs The approved Kiln product website, built in the existing Gatsby application. Monument Grotesk, the close-up One introduction, native hardware carousel and a black Atelier interlude introduce private AI hardware and an agent-native OS. Register interest is the primary conversion. No deposits or pre-orders are collected. Development Validation The signup tests use controlled responses and send no.
+Kiln by Porto Labs The Kiln website uses Gatsby. The homepage is a software-first teaser with a Formspree interest form and a link to book a call. The existing privacy, about and hardware routes remain available directly. Development Validation The signup tests use controlled responses and send no real lead. They cover success, duplicate prevention, rejected responses, network failures, timeout and cleanup. The.
 
 ## Connected knowledge
 
@@ -15,7 +15,7 @@ No outgoing links.
 
 # Kiln by Porto Labs
 
-The approved Kiln product website, built in the existing Gatsby application. Monument Grotesk, the close-up One introduction, native hardware carousel and a black Atelier interlude introduce private AI hardware and an agent-native OS. Register interest is the primary conversion. No deposits or pre-orders are collected.
+The Kiln website uses Gatsby. The homepage is a software-first teaser with a Formspree interest form and a link to book a call. The existing privacy, about and hardware routes remain available directly.
 
 ## Development
 
@@ -36,7 +36,7 @@ The signup tests use controlled responses and send no real lead. They cover succ
 
 ## Release
 
-PR #5 targets `porto-labs-xyz/lander:staging`. Richard owns review, merge and the production-domain release. Source provenance and content boundaries are in `docs/CONTENT-SOURCES.md`.
+Production is built from `main`. Source provenance and content boundaries are in `docs/CONTENT-SOURCES.md`.
 
 ## Structure
 
