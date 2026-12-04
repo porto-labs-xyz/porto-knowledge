@@ -48,6 +48,8 @@ Music delivery, app-chain architecture and node roles.
 - contains_source: [[London APPROVED- release-profile.schema|London APPROVED: release-profile.schema]] (EXTRACTED)
 - contains_source: [[London APPROVED- source-manifest|London APPROVED: source-manifest]] (EXTRACTED)
 - contains_source: [[London Move storage spike (research)|London Move storage spike (research)]] (EXTRACTED)
+- contains_source: [[Kiln Studio production workflow (document)|Kiln Studio production workflow]] (EXTRACTED)
+- contains_source: [[Kiln Studio Privacy Policy|Kiln Studio Privacy Policy]] (EXTRACTED)
 - contains_source: [[Player Prototype (document)|Player Prototype]] (EXTRACTED)
 - contains_source: [[Player Architecture and Behaviour|Player Architecture and Behaviour]] (EXTRACTED)
 - contains_source: [[PIP-2- Network Architecture|PIP-2: Network Architecture]] (EXTRACTED)
@@ -58,6 +60,7 @@ Music delivery, app-chain architecture and node roles.
 - contains: [[London RocksDB ledger (SUPERSEDED)|London RocksDB ledger (SUPERSEDED)]] (EXTRACTED)
 - contains: [[London Move accounting and storage spike|London Move accounting and storage spike]] (EXTRACTED)
 - contains: [[KilnOS Tastemaker cultural forecasts|KilnOS Tastemaker cultural forecasts]] (EXTRACTED)
+- contains: [[Kiln Studio production workflow (concept)|Kiln Studio production workflow]] (EXTRACTED)
 
 ## Source content
 
