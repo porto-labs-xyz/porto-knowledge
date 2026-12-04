@@ -529,7 +529,9 @@
       ],
       "sources": [
         "kiln-studio/README.md",
-        "kiln-studio/privacy.html"
+        "kiln-studio/privacy.html",
+        ".worktrees/studio-payment-privacy/src/content/privacy.json",
+        ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md"
       ],
       "source_sections": {
         "kiln-studio/README.md": [
@@ -548,6 +550,9 @@
           "Credit pricing",
           "Ledger and checkout",
           "Configuration and activation"
+        ],
+        ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md": [
+          "Studio credit payment privacy alignment, 4 December 2026"
         ]
       }
     }
