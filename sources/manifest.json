@@ -99,6 +99,24 @@
       "classification": "restricted_metadata_only",
       "materialize": false,
       "source_revision": "be0f1a3d825883a2547501db67f3b6c4b3047b83"
+    },
+    {
+      "id": "kiln-studio",
+      "url": "https://github.com/porto-labs-xyz/kiln-studio",
+      "workspace_path": "kiln-studio",
+      "authority": "engineering_implementation",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "f9347ccdaaabc58224cc2810750ea36888c25a47"
+    },
+    {
+      "id": "kiln-studio-payment-privacy",
+      "url": "https://github.com/porto-labs-xyz/lander",
+      "workspace_path": ".worktrees/studio-payment-privacy",
+      "authority": "proposed_privacy_alignment",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "a96d03bfbd7ad80aee3d4e9dfe3dbdd4d7f37c41"
     }
   ],
   "documents": [
@@ -566,6 +584,34 @@
       "authority": "prototype_implementation",
       "classification": "restricted_metadata_only",
       "materialize": false
+    },
+    {
+      "path": "kiln-studio/README.md",
+      "source": "kiln-studio",
+      "domain": "product_distribution",
+      "kind": "engineering",
+      "title": "Kiln Studio production workflow"
+    },
+    {
+      "path": "kiln-studio/privacy.html",
+      "source": "kiln-studio",
+      "domain": "product_distribution",
+      "kind": "privacy_notice",
+      "title": "Kiln Studio Privacy Policy"
+    },
+    {
+      "path": ".worktrees/studio-payment-privacy/src/content/privacy.json",
+      "source": "kiln-studio-payment-privacy",
+      "domain": "product_distribution",
+      "kind": "privacy_notice",
+      "title": "Proposed Studio payment privacy mirror"
+    },
+    {
+      "path": ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md",
+      "source": "kiln-studio-payment-privacy",
+      "domain": "product_distribution",
+      "kind": "privacy_provenance",
+      "title": "Studio payment privacy alignment provenance"
     }
   ]
 }
