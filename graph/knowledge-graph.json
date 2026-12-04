@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "directed": true,
-  "generated_at": "2026-12-04T18:09:08.453639+00:00",
+  "generated_at": "2026-12-04T18:12:38.179589+00:00",
   "workspace_fingerprint": "sha256:04d9ed0730f3d96ea15b0067734b22af591ad682c516e937a4b5d62b5e7d85d7",
   "missing_allowlisted_sources": [],
   "nodes": [
@@ -73,6 +73,36 @@
       "description": "How organisational knowledge is refreshed, queried and kept connected."
     },
     {
+      "id": "doc_worktrees_studio_payment_privacy_docs_content_sources_md",
+      "type": "document",
+      "label": "Studio payment privacy alignment provenance",
+      "description": "privacy provenance source. restricted_metadata_only.",
+      "source_path": ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md",
+      "source_repository": "kiln-studio-payment-privacy",
+      "authority": "proposed_privacy_alignment",
+      "classification": "restricted_metadata_only",
+      "kind": "privacy_provenance",
+      "materialized": false,
+      "source_hash": null,
+      "source_revision": "a96d03bfbd7ad80aee3d4e9dfe3dbdd4d7f37c41",
+      "content": null
+    },
+    {
+      "id": "doc_worktrees_studio_payment_privacy_src_content_privacy_json",
+      "type": "document",
+      "label": "Proposed Studio payment privacy mirror",
+      "description": "privacy notice source. restricted_metadata_only.",
+      "source_path": ".worktrees/studio-payment-privacy/src/content/privacy.json",
+      "source_repository": "kiln-studio-payment-privacy",
+      "authority": "proposed_privacy_alignment",
+      "classification": "restricted_metadata_only",
+      "kind": "privacy_notice",
+      "materialized": false,
+      "source_hash": null,
+      "source_revision": "a96d03bfbd7ad80aee3d4e9dfe3dbdd4d7f37c41",
+      "content": null
+    },
+    {
       "id": "doc_kilnos_docs_tastemaker_md",
       "type": "document",
       "label": "KilnOS Tastemaker evidence and forecast review",
@@ -99,7 +129,7 @@
       "kind": "restricted_guidance",
       "materialized": false,
       "source_hash": null,
-      "source_revision": "a7e309b0643df009c0978876f8dc4d88cee895fd",
+      "source_revision": "18f3812847b3a552b61cbb4caea8965c938cc685",
       "content": null
     },
     {
@@ -2348,9 +2378,17 @@
           "source_revision": "f9347ccdaaabc58224cc2810750ea36888c25a47",
           "authority": "engineering_implementation",
           "availability": "restricted_metadata_only"
+        },
+        {
+          "source_path": ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md",
+          "heading": "Studio credit payment privacy alignment, 4 December 2026",
+          "source_hash": null,
+          "source_revision": "a96d03bfbd7ad80aee3d4e9dfe3dbdd4d7f37c41",
+          "authority": "proposed_privacy_alignment",
+          "availability": "restricted_metadata_only"
         }
       ],
-      "content": "Source: kiln-studio/README.md\nDirector onboarding and Crew\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nWorkflow\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDevelopment\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDesign reference library\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nPinterest links on the Moodboard\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nPinterest reference dock\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDeployments and builds\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nHosted Pinterest test\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nBoard access approval\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nRecraft storyboard generation\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nHosted Chinese image-to-video API evaluation\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nGeneration credits and payments\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nCredit pricing\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nLedger and checkout\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nConfiguration and activation\nPrivate source: section pointer only. Read in its approved repository."
+      "content": "Source: kiln-studio/README.md\nDirector onboarding and Crew\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nWorkflow\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDevelopment\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDesign reference library\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nPinterest links on the Moodboard\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nPinterest reference dock\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nDeployments and builds\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nHosted Pinterest test\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nBoard access approval\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nRecraft storyboard generation\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nHosted Chinese image-to-video API evaluation\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nGeneration credits and payments\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nCredit pricing\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nLedger and checkout\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nConfiguration and activation\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: .worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md\nStudio credit payment privacy alignment, 4 December 2026\nPrivate source: section pointer only. Read in its approved repository."
     },
     {
       "id": "route_marketing-deck",
@@ -2489,6 +2527,24 @@
       "target": "domain_knowledge_ops",
       "confidence": "EXTRACTED",
       "evidence": {}
+    },
+    {
+      "source": "domain_product_distribution",
+      "relation": "contains_source",
+      "target": "doc_worktrees_studio_payment_privacy_docs_content_sources_md",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md"
+      }
+    },
+    {
+      "source": "domain_product_distribution",
+      "relation": "contains_source",
+      "target": "doc_worktrees_studio_payment_privacy_src_content_privacy_json",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/studio-payment-privacy/src/content/privacy.json"
+      }
     },
     {
       "source": "domain_product_distribution",
@@ -3883,6 +3939,24 @@
       "confidence": "EXTRACTED",
       "evidence": {
         "source_path": "kiln-studio/privacy.html"
+      }
+    },
+    {
+      "source": "doc_worktrees_studio_payment_privacy_src_content_privacy_json",
+      "relation": "describes",
+      "target": "concept_kiln_studio_workflow",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/studio-payment-privacy/src/content/privacy.json"
+      }
+    },
+    {
+      "source": "doc_worktrees_studio_payment_privacy_docs_content_sources_md",
+      "relation": "describes",
+      "target": "concept_kiln_studio_workflow",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md"
       }
     },
     {

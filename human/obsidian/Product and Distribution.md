@@ -9,6 +9,8 @@ Music delivery, app-chain architecture and node roles.
 
 ## Connected knowledge
 
+- contains_source: [[Studio payment privacy alignment provenance|Studio payment privacy alignment provenance]] (EXTRACTED)
+- contains_source: [[Proposed Studio payment privacy mirror|Proposed Studio payment privacy mirror]] (EXTRACTED)
 - contains_source: [[KilnOS Tastemaker evidence and forecast review|KilnOS Tastemaker evidence and forecast review]] (EXTRACTED)
 - contains_source: [[London APPROVED- Status, approval and exact scope|London APPROVED: Status, approval and exact scope]] (EXTRACTED)
 - contains_source: [[London APPROVED- Executive architecture|London APPROVED: Executive architecture]] (EXTRACTED)

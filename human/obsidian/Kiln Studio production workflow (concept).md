@@ -72,3 +72,7 @@ Private source: section pointer only. Read in its approved repository.
 Source: kiln-studio/README.md
 Configuration and activation
 Private source: section pointer only. Read in its approved repository.
+
+Source: .worktrees/studio-payment-privacy/docs/CONTENT-SOURCES.md
+Studio credit payment privacy alignment, 4 December 2026
+Private source: section pointer only. Read in its approved repository.
