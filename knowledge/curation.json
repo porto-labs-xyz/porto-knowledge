@@ -515,6 +515,41 @@
           "Operation and acceptance"
         ]
       }
+    },
+    "concept_kiln_studio_workflow": {
+      "label": "Kiln Studio production workflow",
+      "domain": "product_distribution",
+      "description": "Browser-based short-ad production workspace. The owning README records a proposed USD credit payment model, five introductory individual generations, paid-generation margin assumptions and the connected Recraft frame generator. Video models remain evaluation candidates. Payment activation, new account consent and hosted payment validation are pending.",
+      "aliases": [
+        "Kiln Studio",
+        "Short-ad production",
+        "Generation credits",
+        "Studio pricing",
+        "Five free generations"
+      ],
+      "sources": [
+        "kiln-studio/README.md",
+        "kiln-studio/privacy.html"
+      ],
+      "source_sections": {
+        "kiln-studio/README.md": [
+          "Director onboarding and Crew",
+          "Workflow",
+          "Development",
+          "Design reference library",
+          "Pinterest links on the Moodboard",
+          "Pinterest reference dock",
+          "Deployments and builds",
+          "Hosted Pinterest test",
+          "Board access approval",
+          "Recraft storyboard generation",
+          "Hosted Chinese image-to-video API evaluation",
+          "Generation credits and payments",
+          "Credit pricing",
+          "Ledger and checkout",
+          "Configuration and activation"
+        ]
+      }
     }
   },
   "relations": [
@@ -732,6 +767,13 @@
         "concept_kilnos_tastemaker"
       ],
       "instruction": "Read the private implementation guide. Separate source and fixture evidence from AWS operation, model output and prospective forecasting acceptance. Preserve source attribution and metadata-only privacy."
+    },
+    "kiln-studio": {
+      "label": "Kiln Studio",
+      "start": [
+        "concept_kiln_studio_workflow"
+      ],
+      "instruction": "Use the owning repository for workflow and implementation details."
     }
   }
 }
