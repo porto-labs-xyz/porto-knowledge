@@ -20,6 +20,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Validate enrichment and committed graph
         run: |
           python3 -m unittest discover -s tests
