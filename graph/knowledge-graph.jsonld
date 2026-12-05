@@ -73,6 +73,21 @@
       "description": "How organisational knowledge is refreshed, queried and kept connected."
     },
     {
+      "id": "doc_worktrees_kiln_studio_mp4_export_readme_md",
+      "type": "document",
+      "label": "Kiln Studio MP4 export and mobile sharing review",
+      "description": "engineering source. restricted_metadata_only.",
+      "source_path": ".worktrees/kiln-studio-mp4-export/README.md",
+      "source_repository": "kiln-studio-mp4-export",
+      "authority": "review_branch_implementation",
+      "classification": "restricted_metadata_only",
+      "kind": "engineering",
+      "materialized": false,
+      "source_hash": null,
+      "source_revision": "bc152c78bfbc0b8f7aa86497ca9f5c5dfa0da8cf",
+      "content": null
+    },
+    {
       "id": "doc_kilnos_docs_tastemaker_md",
       "type": "document",
       "label": "KilnOS Tastemaker evidence and forecast review",
@@ -99,7 +114,7 @@
       "kind": "restricted_guidance",
       "materialized": false,
       "source_hash": null,
-      "source_revision": "e78fe2f346f9d47c68b1198a05dbcbb19f757803",
+      "source_revision": "5b65f2bc5c0f31a7f4c6a214a99757e670071253",
       "content": null
     },
     {
@@ -2235,13 +2250,15 @@
       "id": "concept_kiln_studio_workflow",
       "type": "concept",
       "label": "Kiln Studio production workflow",
-      "description": "Studio PR #58 restores a narrow left-side Crew rail on phones and desktop, a dismissible Producer speech bubble saying “Drag an image into the board.”, cheeky production remarks and a transient first-load reference-drag demonstration. The canvas reserves room for a complete first-view reference thumbnail after wrapped filters. The animation starts after sign-in and photo loading, stops on interaction and adds no project content. Reduced motion retains the written tip. Build, unit and browser fixtures passed; merge, production release and physical handset acceptance remain separate.",
+      "description": "Studio PR #58 restores a narrow left-side Crew rail on phones and desktop, a dismissible Producer speech bubble saying “Drag an image into the board.”, cheeky production remarks and a transient first-load reference-drag demonstration. The canvas reserves room for a complete first-view reference thumbnail after wrapped filters. The animation starts after sign-in and photo loading, stops on interaction and adds no project content. Reduced motion retains the written tip. Build, unit and browser fixtures passed; merge, production release and physical handset acceptance remain separate. The MP4 export review supersedes MOV as the default. Studio encodes H.264 video and AAC-LC for scored films locally, with MOV available as a download on browsers without H.264 encoding. The mobile share sheet receives the prepared MP4 and #madebykiln caption. Physical Galaxy playback and installed sharing targets require separate verification.",
       "aliases": [
         "Kiln Studio",
         "Studio mobile references",
         "Producer speech bubble",
         "Crew rail",
-        "Reference drag demonstration"
+        "Reference drag demonstration",
+        "H.264 MP4 export",
+        "Native mobile file sharing"
       ],
       "authority": "source_grounded",
       "temporal_scope": "verify_source",
@@ -2269,9 +2286,17 @@
           "source_revision": "be805bcb10f0ef632f8c07953c365ea3d5ce431f",
           "authority": "engineering_implementation",
           "availability": "restricted_metadata_only"
+        },
+        {
+          "source_path": ".worktrees/kiln-studio-mp4-export/README.md",
+          "heading": "Mobile framing and social export",
+          "source_hash": null,
+          "source_revision": "bc152c78bfbc0b8f7aa86497ca9f5c5dfa0da8cf",
+          "authority": "review_branch_implementation",
+          "availability": "restricted_metadata_only"
         }
       ],
-      "content": "Source: kiln-studio/README.md\nLeft Crew and first-view references\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nWorkflow\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nMobile viewing\nPrivate source: section pointer only. Read in its approved repository."
+      "content": "Source: kiln-studio/README.md\nLeft Crew and first-view references\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nWorkflow\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: kiln-studio/README.md\nMobile viewing\nPrivate source: section pointer only. Read in its approved repository.\n\nSource: .worktrees/kiln-studio-mp4-export/README.md\nMobile framing and social export\nPrivate source: section pointer only. Read in its approved repository."
     },
     {
       "id": "route_kiln-studio-release",
@@ -2414,6 +2439,15 @@
       "target": "domain_knowledge_ops",
       "confidence": "EXTRACTED",
       "evidence": {}
+    },
+    {
+      "source": "domain_product_distribution",
+      "relation": "contains_source",
+      "target": "doc_worktrees_kiln_studio_mp4_export_readme_md",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/kiln-studio-mp4-export/README.md"
+      }
     },
     {
       "source": "domain_product_distribution",
@@ -3806,6 +3840,15 @@
       "confidence": "EXTRACTED",
       "evidence": {
         "source_path": "kiln-studio/README.md"
+      }
+    },
+    {
+      "source": "doc_worktrees_kiln_studio_mp4_export_readme_md",
+      "relation": "describes",
+      "target": "concept_kiln_studio_workflow",
+      "confidence": "EXTRACTED",
+      "evidence": {
+        "source_path": ".worktrees/kiln-studio-mp4-export/README.md"
       }
     },
     {

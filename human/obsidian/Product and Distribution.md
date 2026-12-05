@@ -9,6 +9,7 @@ Music delivery, app-chain architecture and node roles.
 
 ## Connected knowledge
 
+- contains_source: [[Kiln Studio MP4 export and mobile sharing review|Kiln Studio MP4 export and mobile sharing review]] (EXTRACTED)
 - contains_source: [[KilnOS Tastemaker evidence and forecast review|KilnOS Tastemaker evidence and forecast review]] (EXTRACTED)
 - contains_source: [[London APPROVED- Status, approval and exact scope|London APPROVED: Status, approval and exact scope]] (EXTRACTED)
 - contains_source: [[London APPROVED- Executive architecture|London APPROVED: Executive architecture]] (EXTRACTED)
