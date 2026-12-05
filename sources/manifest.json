@@ -108,6 +108,15 @@
       "classification": "restricted_metadata_only",
       "materialize": false,
       "source_revision": "be805bcb10f0ef632f8c07953c365ea3d5ce431f"
+    },
+    {
+      "id": "kiln-studio-mp4-export",
+      "url": "https://github.com/porto-labs-xyz/kiln-studio",
+      "workspace_path": ".worktrees/kiln-studio-mp4-export",
+      "authority": "review_branch_implementation",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "bc152c78bfbc0b8f7aa86497ca9f5c5dfa0da8cf"
     }
   ],
   "documents": [
@@ -582,6 +591,13 @@
       "domain": "product_distribution",
       "kind": "engineering",
       "title": "Kiln Studio production workflow"
+    },
+    {
+      "path": ".worktrees/kiln-studio-mp4-export/README.md",
+      "source": "kiln-studio-mp4-export",
+      "domain": "product_distribution",
+      "kind": "engineering",
+      "title": "Kiln Studio MP4 export and mobile sharing review"
     }
   ]
 }
