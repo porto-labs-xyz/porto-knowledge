@@ -517,7 +517,7 @@
       }
     },
     "concept_kiln_studio_billing_review": {
-      "label": "Kiln Studio Creator billing review",
+      "label": "Kiln Studio Creator subscription lifecycle",
       "domain": "product_distribution",
       "authority": "review_branch_implementation",
       "description": "Review implementation of Creator at $11 USD monthly with 1,100 rollover credits per paid month, Stripe checkout, billing management, invoice history and idempotent paid-invoice fulfillment. Local build, payment fixtures, isolated Redis and desktop/mobile browser checks passed. Stripe activation remains pending at the founder's request. No merge, deployment or live-payment acceptance is claimed.",
