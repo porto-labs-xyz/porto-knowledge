@@ -515,6 +515,26 @@
           "Operation and acceptance"
         ]
       }
+    },
+    "concept_kiln_studio_billing_review": {
+      "label": "Kiln Studio Creator billing review",
+      "domain": "product_distribution",
+      "authority": "review_branch_implementation",
+      "description": "Review implementation of Creator at $11 USD monthly with 1,100 rollover credits per paid month, Stripe checkout, billing management, invoice history and idempotent paid-invoice fulfillment. Local build, payment fixtures, isolated Redis and desktop/mobile browser checks passed. Stripe activation remains pending at the founder's request. No merge, deployment or live-payment acceptance is claimed.",
+      "aliases": [
+        "Creator subscription",
+        "Stripe billing",
+        "Monthly credit allowance"
+      ],
+      "sources": [
+        ".worktrees/studio-creator-billing/README.md"
+      ],
+      "source_sections": {
+        ".worktrees/studio-creator-billing/README.md": [
+          "Creator subscription and billing area",
+          "Stripe setup and acceptance"
+        ]
+      }
     }
   },
   "relations": [
@@ -732,6 +752,13 @@
         "concept_kilnos_tastemaker"
       ],
       "instruction": "Read the private implementation guide. Separate source and fixture evidence from AWS operation, model output and prospective forecasting acceptance. Preserve source attribution and metadata-only privacy."
+    },
+    "kiln-studio-billing": {
+      "label": "Kiln Studio billing review",
+      "start": [
+        "concept_kiln_studio_billing_review"
+      ],
+      "instruction": "Read the pinned implementation and activation checklist. Distinguish local fixtures and review code from configured merchant resources and live payments. Keep the restricted source metadata-only. Stripe activation is pending."
     }
   }
 }
