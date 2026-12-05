@@ -43,6 +43,15 @@
     }
   },
   "concepts": {
+    "concept_kiln_studio_releases": {
+      "label": "Kiln Studio staging and releases",
+      "domain": "product_distribution",
+      "aliases": ["Studio staging", "Studio release workflow", "Studio SemVer"],
+      "sources": ["kiln-studio/README.md"],
+      "source_sections": {
+        "kiln-studio/README.md": ["Deployments and builds", "Promoting and publishing a release"]
+      }
+    },
     "concept_artist_control": {
       "label": "Artist ownership and control",
       "domain": "mission_market",
@@ -667,6 +676,11 @@
     ]
   ],
   "routes": {
+    "kiln-studio-release": {
+      "label": "Kiln Studio staging and releases",
+      "start": ["concept_kiln_studio_releases"],
+      "instruction": "Read the Studio README on main. Verify the default branch, Vercel Preview deployment, release workflow availability and published GitHub release separately."
+    },
     "marketing-deck": {
       "label": "Marketing deck",
       "start": [
