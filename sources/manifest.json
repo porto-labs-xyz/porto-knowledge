@@ -3,6 +3,15 @@
   "description": "Allowlisted Porto sources. Source repositories are authoritative; this graph is a private projection.",
   "repositories": [
     {
+      "id": "kiln-studio",
+      "url": "https://github.com/porto-labs-xyz/kiln-studio",
+      "workspace_path": "kiln-studio",
+      "authority": "engineering_implementation",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "21176fcbf3edf3d330dbc0fdcde2c3cf6944e130"
+    },
+    {
       "id": "whitepaper",
       "url": "https://github.com/porto-labs-xyz/whitepaper.git",
       "workspace_path": "whitepaper",
@@ -102,6 +111,13 @@
     }
   ],
   "documents": [
+    {
+      "path": "kiln-studio/README.md",
+      "source": "kiln-studio",
+      "domain": "product_distribution",
+      "kind": "engineering",
+      "title": "Kiln Studio production workflow"
+    },
     {
       "path": "whitepaper/porto-whitepaper.md",
       "source": "whitepaper",
