@@ -652,7 +652,7 @@
     "kiln-studio-release": {
       "label": "Kiln Studio staging and releases",
       "start": ["concept_kiln_studio_releases"],
-      "instruction": "Read the Studio README on staging. Verify the default branch, Vercel Preview deployment, main workflow availability and published GitHub release separately."
+      "instruction": "Read the Studio README on main. Verify the default branch, Vercel Preview deployment, release workflow availability and published GitHub release separately."
     },
     "marketing-deck": {
       "label": "Marketing deck",
