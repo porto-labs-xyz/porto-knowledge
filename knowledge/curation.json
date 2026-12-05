@@ -515,6 +515,27 @@
           "Operation and acceptance"
         ]
       }
+    },
+    "concept_kiln_studio_workflow": {
+      "label": "Kiln Studio production workflow",
+      "domain": "product_distribution",
+      "description": "Review implementation of the Studio interface. Local validation and production acceptance are separate evidence.",
+      "aliases": [
+        "Kiln Studio",
+        "Studio glass interface",
+        "Liquid Glass",
+        "Chakra UI"
+      ],
+      "sources": [
+        "kiln-studio/README.md"
+      ],
+      "source_sections": {
+        "kiln-studio/README.md": [
+          "Workflow",
+          "Glass interface and motion",
+          "Development"
+        ]
+      }
     }
   },
   "relations": [
@@ -732,6 +753,13 @@
         "concept_kilnos_tastemaker"
       ],
       "instruction": "Read the private implementation guide. Separate source and fixture evidence from AWS operation, model output and prospective forecasting acceptance. Preserve source attribution and metadata-only privacy."
+    },
+    "kiln-studio": {
+      "label": "Kiln Studio",
+      "instruction": "Read the owning repository for workflow, interface decisions and validation scope. Preserve the restricted source boundary.",
+      "start": [
+        "concept_kiln_studio_workflow"
+      ]
     }
   }
 }
