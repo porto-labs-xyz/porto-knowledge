@@ -99,6 +99,15 @@
       "classification": "restricted_metadata_only",
       "materialize": false,
       "source_revision": "be0f1a3d825883a2547501db67f3b6c4b3047b83"
+    },
+    {
+      "id": "studio-creator-billing-review",
+      "url": "https://github.com/porto-labs-xyz/kiln-studio",
+      "workspace_path": ".worktrees/studio-creator-billing",
+      "authority": "review_branch_implementation",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "01aa439cc9cdf9425acae072e93d4e1081e365ba"
     }
   ],
   "documents": [
@@ -566,6 +575,13 @@
       "authority": "prototype_implementation",
       "classification": "restricted_metadata_only",
       "materialize": false
+    },
+    {
+      "path": ".worktrees/studio-creator-billing/README.md",
+      "source": "studio-creator-billing-review",
+      "domain": "product_distribution",
+      "kind": "engineering_review",
+      "title": "Kiln Studio Creator subscriptions and billing review"
     }
   ]
 }
