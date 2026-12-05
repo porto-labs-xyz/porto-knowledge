@@ -515,6 +515,28 @@
           "Operation and acceptance"
         ]
       }
+    },
+    "concept_kiln_studio_workflow": {
+      "label": "Kiln Studio production workflow",
+      "domain": "product_distribution",
+      "description": "Studio PR #58 restores a narrow left-side Crew rail on phones and desktop, a dismissible Producer speech bubble saying “Drag an image into the board.”, cheeky production remarks and a transient first-load reference-drag demonstration. The canvas reserves room for a complete first-view reference thumbnail after wrapped filters. The animation starts after sign-in and photo loading, stops on interaction and adds no project content. Reduced motion retains the written tip. Build, unit and browser fixtures passed; merge, production release and physical handset acceptance remain separate.",
+      "aliases": [
+        "Kiln Studio",
+        "Studio mobile references",
+        "Producer speech bubble",
+        "Crew rail",
+        "Reference drag demonstration"
+      ],
+      "sources": [
+        "kiln-studio/README.md"
+      ],
+      "source_sections": {
+        "kiln-studio/README.md": [
+          "Left Crew and first-view references",
+          "Workflow",
+          "Mobile viewing"
+        ]
+      }
     }
   },
   "relations": [
@@ -637,6 +659,11 @@
       "concept_kilnos_tastemaker",
       "requires",
       "concept_knowledge_refresh"
+    ],
+    [
+      "concept_kiln_studio_workflow",
+      "requires",
+      "concept_knowledge_refresh"
     ]
   ],
   "routes": {
@@ -732,6 +759,13 @@
         "concept_kilnos_tastemaker"
       ],
       "instruction": "Read the private implementation guide. Separate source and fixture evidence from AWS operation, model output and prospective forecasting acceptance. Preserve source attribution and metadata-only privacy."
+    },
+    "kiln-studio": {
+      "label": "Kiln Studio",
+      "start": [
+        "concept_kiln_studio_workflow"
+      ],
+      "instruction": "Read the owning Studio README and verify current code, pull request and deployment state. Review the left Crew and first-view references section for the superseding design decision. Keep local browser fixtures separate from production and physical handset acceptance."
     }
   }
 }
