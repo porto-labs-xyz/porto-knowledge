@@ -22,6 +22,7 @@ How organisational knowledge is refreshed, queried and kept connected.
 - contains_source: [[Whitepaper Contents|Whitepaper Contents]] (EXTRACTED)
 - contains: [[Knowledge refresh and impact review|Knowledge refresh and impact review]] (EXTRACTED)
 - contains: [[FREQ deployment documentation|FREQ deployment documentation]] (EXTRACTED)
+- provides_route: [[Kiln Studio staging and releases (agent_route)|Kiln Studio staging and releases]] (EXTRACTED)
 - provides_route: [[Marketing deck|Marketing deck]] (EXTRACTED)
 - provides_route: [[Landing page|Landing page]] (EXTRACTED)
 - provides_route: [[Protocol change|Protocol change]] (EXTRACTED)
