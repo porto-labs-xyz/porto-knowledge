@@ -99,6 +99,15 @@
       "classification": "restricted_metadata_only",
       "materialize": false,
       "source_revision": "be0f1a3d825883a2547501db67f3b6c4b3047b83"
+    },
+    {
+      "id": "kiln-studio",
+      "url": "https://github.com/porto-labs-xyz/kiln-studio",
+      "workspace_path": "kiln-studio",
+      "authority": "engineering_implementation",
+      "classification": "restricted_metadata_only",
+      "materialize": false,
+      "source_revision": "181ec85abd9a5ccf8c98441e86a9d4dd898b914e"
     }
   ],
   "documents": [
@@ -566,6 +575,13 @@
       "authority": "prototype_implementation",
       "classification": "restricted_metadata_only",
       "materialize": false
+    },
+    {
+      "path": "kiln-studio/README.md",
+      "source": "kiln-studio",
+      "domain": "product_distribution",
+      "kind": "engineering",
+      "title": "Kiln Studio production workflow"
     }
   ]
 }
